@@ -102,9 +102,9 @@ let cameraContainer;
 // Экономика и данные игрока
 let globalCoins = 0;
 let unlockedBiomes = [0]; 
-let biomeCosts = [0, 250, 300, 300, 800, 800, 1800, 1800]; 
+let biomeCosts = [0, 10, 10, 10, 10, 10, 10, 10]; 
 let unlockedChars = [0]; 
-let charCosts = [0, 600, 900, 900]; 
+let charCosts = [0, 0, 0, 0]; 
 window.selectedCharID = 0; 
 let recordDistance = 0;
 let adDistanceBuffer = 0;
